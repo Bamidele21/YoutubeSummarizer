@@ -1,0 +1,17 @@
+langchain
+python-dotenv
+langchain-community
+bs4
+wikipedia
+langchain-text-splitters
+langchain-openai
+langchain_huggingface
+langchain-groq
+openai
+streamlit
+validators ==0.28.1
+youtube-transcript-api==1.1.1
+unstructured 
+pytube
+langchain-yt-dlp
+yt-dlp
